@@ -1,1 +1,1 @@
-Welcome to the make_library wiki!
+[[サポートページ|SupporPage]]
