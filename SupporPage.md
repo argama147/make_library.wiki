@@ -18,5 +18,5 @@
 
 P.88 図6.11がライブラリ作成終了画面の画像になっていませんでした。
 ただしくは、下記のような画面になります。
-<img src="https://user-images.githubusercontent.com/5881452/97802807-58bfe380-1c89-11eb-9cfd-aae757a4f2a3.jpg" width="320px">
+<img src="https://user-images.githubusercontent.com/5881452/97802807-58bfe380-1c89-11eb-9cfd-aae757a4f2a3.jpg" width="640px">
 
