@@ -16,7 +16,21 @@
 
 # 第１版 訂正
 
-P.88 図6.11がライブラリ作成終了画面の画像になっていませんでした。
+#P.88
+
+図6.11がライブラリ作成終了画面の画像になっていませんでした。
 ただしくは、下記のような画面になります。
 <img src="https://user-images.githubusercontent.com/5881452/97802807-58bfe380-1c89-11eb-9cfd-aae757a4f2a3.jpg" width="640px">
+
+# 5.3項
+
+関数名が本文とサンプルと食い違っていました。本文の内容を下記のように訂正致します。
+
+(誤)create  
+(正)createInstance  
+  
+(誤)destory_t  
+(正)deleteInstance  
+
+
 
