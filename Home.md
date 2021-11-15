@@ -1,1 +1,1 @@
-[[サポートページ|SupporPage]]
+[[サポートページ|SupportPage]]
