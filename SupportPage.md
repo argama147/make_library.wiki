@@ -41,3 +41,13 @@
 # 第2版
 
 初版の誤記は修正済み。
+
+## 誤記訂正
+
+### 2.3項
+
+「実行結果：Cygwinの動的リンク」の最初のディレクトリ移動の記述箇所
+
+（誤）$cd /cygdrive/C/make_library/C_Command/DynamicLoad1/makeLibrary/
+
+（正）$cd /cygdrive/C/make_library/C_Command/StaticLinkDynamicLink/makeLibrary/
